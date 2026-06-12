@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task Manager</title>
+    <script src="https://code.jquery.com/jquery-4.0.0.js"></script>
+    <style>
+        body{
+            background-color: beige;
+        }
+        .highlight{
+            background-color: lightyellow;
+        }
+        .completed{
+            text-decoration: line-through;
+            color: grey;
+        }
+        .removeButton{
+            color: red;
+            cursor: pointer;
+        }
+        .editButton{
+            color: blue;
+            margin: 0px 10px;   /*0px for top&bottom   10px for left&right*/
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Task Manager</h1><br>
+    <input type="text" placeholder="Enter your Task" id="taskInput" />
+    <button id="addTask">Add Task</button>
+    <ul id="taskList">
+        <!-- task items will be added here.... -->
+    </ul>
+    
+    <script src="./js/taskManager.js"></script>
+</body>
+</html>
